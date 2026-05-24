@@ -123,6 +123,8 @@ services:
       - backup-restore:/backup_restore
       - data:/data
       - tmp:/tmp
+      - ./geoserver-entrypoint.sh:/usr/local/tomcat/tmp/entrypoint.sh
+      - ./geoserver-tasks.py:/usr/local/tomcat/tmp/tasks.py
     restart: unless-stopped
     depends_on:
       data-dir-conf:

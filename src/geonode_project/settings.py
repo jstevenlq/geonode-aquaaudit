@@ -77,3 +77,9 @@ TEMPLATES[0].pop("APP_DIRS", None)
 PROJECT_FIXTURES = [
     # List project-related fixture files here, in the order they should be loaded.
 ]
+
+CSRF_TRUSTED_ORIGINS = ['http://100.120.121.56:506']
+ALLOWED_HOSTS = ['django', '100.120.121.56', 'localhost']
+
+CSRF_COOKIE_SECURE = False
+SESSION_COOKIE_SECURE = False
